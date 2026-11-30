@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Mish Dash</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">NEBULA RUN 08</p>
+          <h1>Mish <span>Dash</span></h1>
+        </div>
+        <button id="soundButton" class="icon-button" aria-label="Toggle sound">♪</button>
+      </header>
+
+      <section class="game-card" aria-label="Game">
+        <canvas id="gameCanvas"></canvas>
+        <div class="hud">
+          <div class="stat">
+            <span>SCORE</span>
+            <strong id="score">0000</strong>
+          </div>
+          <div class="stat stat-right">
+            <span>BEST</span>
+            <strong id="best">0000</strong>
+          </div>
+        </div>
+
+        <div id="startScreen" class="overlay">
+          <div class="planet" aria-hidden="true">
+            <div class="planet-ring"></div>
+          </div>
+          <p class="overlay-kicker">Dodge the debris</p>
+          <h2>Ride the<br /><em>star stream</em></h2>
+          <p class="instructions">Move with arrows or drag to steer</p>
+          <button id="startButton" class="play-button">
+            <span>Start run</span>
+            <b>›</b>
+          </button>
+        </div>
+
+        <div id="gameOverScreen" class="overlay hidden">
+          <p class="overlay-kicker">Run ended</p>
+          <h2><em id="finalScore">0</em><br />points</h2>
+          <p id="newBest" class="instructions">The nebula remembers</p>
+          <button id="restartButton" class="play-button">
+            <span>Fly again</span>
+            <b>↻</b>
+          </button>
+        </div>
+      </section>
+    </main>
+    <script src="game.js"></script>
+  </body>
+</html>
